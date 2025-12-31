@@ -1,0 +1,4 @@
+# Nested repos (they have their own git)
+.github/
+sdk/
+onbot/
