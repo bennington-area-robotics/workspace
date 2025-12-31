@@ -1,0 +1,51 @@
+{
+	"folders": [
+		{
+			"name": "workspace",
+			"path": "."
+		},
+		{
+			"name": ".github",
+			"path": ".github"
+		},
+		{
+			"name": "onbot/18650-onbot-intothedeep",
+			"path": "onbot/18650-onbot-intothedeep"
+		},
+		{
+			"name": "onbot/32473-onbot-decode",
+			"path": "onbot/32473-onbot-decode"
+		},
+		{
+			"name": "sdk/18650-sdk-centerstage",
+			"path": "sdk/18650-sdk-centerstage"
+		},
+		{
+			"name": "sdk/18650-sdk-decode",
+			"path": "sdk/18650-sdk-decode"
+		},
+		{
+			"name": "sdk/18650-sdk-intothedeep",
+			"path": "sdk/18650-sdk-intothedeep"
+		},
+		{
+			"name": "sdk/18650-sdk-intothedeep-fork",
+			"path": "sdk/18650-sdk-intothedeep-fork"
+		},
+		{
+			"name": "sdk/18650-sdk-powerplay",
+			"path": "sdk/18650-sdk-powerplay"
+		},
+		{
+			"name": "sdk/18650-sdk-powerplay-redux",
+			"path": "sdk/18650-sdk-powerplay-redux"
+		},
+		{
+			"name": "sdk/32473-sdk-decode",
+			"path": "sdk/32473-sdk-decode"
+		}
+	],
+	"settings": {
+		"git.repositoryScanMaxDepth": 3
+	}
+}
