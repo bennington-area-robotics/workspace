@@ -5,6 +5,10 @@
 			"path": "."
 		},
 		{
+			"name": "bennington-area-robotics.github.io",
+			"path": "bennington-area-robotics.github.io"
+		},
+		{
 			"name": ".github",
 			"path": ".github"
 		},
