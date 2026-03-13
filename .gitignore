@@ -3,3 +3,4 @@
 sdk/
 onbot/
 bennington-area-robotics.github.io/
+.claude/settings.local.json
