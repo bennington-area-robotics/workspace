@@ -5,12 +5,16 @@
 			"path": "."
 		},
 		{
-			"name": "bennington-area-robotics.github.io",
-			"path": "bennington-area-robotics.github.io"
-		},
-		{
 			"name": ".github",
 			"path": ".github"
+		},
+		{
+			"name": "bamvt.com",
+			"path": "web/bamvt.com"
+		},
+		{
+			"name": "robotics.bamvt.com",
+			"path": "web/robotics.bamvt.com"
 		},
 		{
 			"name": "onbot/18650-onbot-intothedeep",
