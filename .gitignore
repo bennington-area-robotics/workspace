@@ -3,4 +3,5 @@
 sdk/
 onbot/
 web/
+publications/
 .claude/settings.local.json

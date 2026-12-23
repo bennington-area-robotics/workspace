@@ -25,6 +25,10 @@
 			"path": "onbot/32473-onbot-decode"
 		},
 		{
+			"name": "publications/robotics-design-field-guides",
+			"path": "publications/robotics-design-field-guides"
+		},
+		{
 			"name": "sdk/18650-sdk-centerstage",
 			"path": "sdk/18650-sdk-centerstage"
 		},
