@@ -6,14 +6,14 @@ This is not a monorepo. The parent `workspace` repository tracks only the shared
 
 ## Websites
 
-- **`bennington-area-robotics.github.io/`** — Team site at `robotics.bamvt.com`. Jekyll + GitHub Pages.
-- **`bamvt.com/`** — Main org site at `dev.bamvt.com`. Jekyll + GitHub Pages.
+- **`web/robotics.bamvt.com/`** — Team site at `robotics.bamvt.com`. Jekyll + GitHub Pages.
+- **`web/bamvt.com/`** — Main org site at `www.bamvt.com`. Jekyll + GitHub Pages.
 
-Both sites use kramdown markdown and the `jekyll-redirect-from` plugin. No local build tooling — Jekyll builds run on GitHub Pages on push.
+Both sites use kramdown markdown and the `jekyll-redirect-from` plugin. GitHub Pages builds and deploys them on push. Each site has a Gemfile for local Jekyll builds and previews; follow the commands in its `AGENTS.md`, and run `bundle exec jekyll build` to check a change before pushing.
 
 ## Robot Code
 
-- **`sdk/`** — Android Studio (Gradle) projects for FTC teams 18650 and 32473, across multiple seasons. Uses FTC SDK, Road Runner, and AprilTag vision.
+- **`sdk/`** — Android Studio (Gradle) projects for FTC teams 18650 and 32473, across multiple seasons. Uses the FTC SDK and AprilTag vision, with Road Runner in the Into the Deep code and Pedro Pathing in the Decode and BIOBUZZ code.
 - **`onbot/`** — OnBot Java and Blocks code for direct Control Hub programming.
 
 ## Publications

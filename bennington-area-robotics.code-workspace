@@ -53,6 +53,10 @@
 			"path": "sdk/18650-sdk-powerplay-redux"
 		},
 		{
+			"name": "sdk/32473-sdk-biobuzz",
+			"path": "sdk/32473-sdk-biobuzz"
+		},
+		{
 			"name": "sdk/32473-sdk-decode",
 			"path": "sdk/32473-sdk-decode"
 		}
